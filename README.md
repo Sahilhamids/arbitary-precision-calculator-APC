@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Typing SVG Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Arbitrary+Precision+Calculator+(APC);Big+Integer+Arithmetic+in+C;Addition+%7C+Subtraction+%7C+Multiplication+%7C+Division" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Arbitrary+Precision+Calculator+(APC);Big+Integer+Arithmetic+in+C;Addition+%7C+Subtraction+%7C+Multiplication+%7C+Division" alt="Typing SVG" />
 
 <br/>
 
